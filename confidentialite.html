@@ -41,15 +41,15 @@
   <!-- ===================== ENGLISH ===================== -->
   <section id="contenu-en">
     <h1>Privacy Policy</h1>
-    <p class="discret">App <span class="marque">Recap</span> — published by Florian Thibault.<br/>
-    Last updated: 16 June 2026.</p>
+    <p class="discret">App <span class="marque">Recap</span> — published by BrightVision.<br/>
+    Last updated: 10 August 2026.</p>
 
     <p>This policy explains what data <span class="marque">Recap</span> processes, why, who it
     is shared with, and how long it is kept. Recap turns your videos/audio into transcripts,
     summaries, study cards and a chat assistant.</p>
 
     <h2>1. Who we are</h2>
-    <p>Data controller: Florian Thibault. Contact:
+    <p>Data controller: BrightVision. Contact:
     <a href="mailto:support.app.bv@gmail.com">support.app.bv@gmail.com</a>.</p>
 
     <h2>2. Data we process</h2>
@@ -57,24 +57,42 @@
       <tr><th>Data</th><th>Why</th><th>Stored where</th></tr>
       <tr><td>Name, email, user ID (via Google Sign-In)</td><td>Authentication, account management</td><td>Our server (Supabase)</td></tr>
       <tr><td>Purchase history (subscription, status)</td><td>Unlock paid plan, fraud prevention</td><td>Our server (Supabase), RevenueCat, Google Play</td></tr>
-      <tr><td>Audio extracted from your media</td><td>Speech-to-text transcription</td><td>Sent to Groq, processed in real time, <strong>not stored</strong></td></tr>
-      <tr><td>Transcript text (when you use AI features)</td><td>Summaries, study cards, chat</td><td>Sent to Google (Gemini), processed in real time, <strong>not stored on server</strong></td></tr>
+      <tr><td>Audio extracted from your media</td><td>Speech-to-text transcription</td><td>Sent to Groq, processed in real time, <strong>never stored on our servers</strong> — see §3</td></tr>
+      <tr><td>Transcript text (when you use AI features)</td><td>Summaries, study cards, chat</td><td>Sent to Google (Gemini <strong>free tier</strong>), <strong>never stored on our servers</strong> — but used by Google, see §3</td></tr>
       <tr><td>App usage (transcription counts, quotas)</td><td>Enforce plan limits, anti-abuse</td><td>Our server (Supabase)</td></tr>
       <tr><td>Device / installation identifier</td><td>Purchase validation, fraud prevention (RevenueCat)</td><td>RevenueCat</td></tr>
       <tr><td>Your content: transcripts, summaries, cards, chat, thumbnails, imported media</td><td>Core app features</td><td><strong>Only on your device</strong> — never sent to our servers</td></tr>
     </table>
 
-    <h2>3. Service providers</h2>
+    <h2>3. Service providers &amp; artificial intelligence</h2>
     <p>We use the following processors, acting on our behalf: <strong>Supabase</strong> (auth,
     database), <strong>Groq</strong> (transcription), <strong>Google / Gemini</strong> (AI
     summaries, cards, chat), <strong>RevenueCat</strong> and <strong>Google Play Billing</strong>
     (subscriptions). We do <strong>not</strong> sell your data and we do <strong>not</strong> use
     it for advertising. The app contains <strong>no ads and no advertising identifier</strong>.</p>
 
+    <p>What the two AI providers do with your content — <strong>the two regimes differ</strong>,
+    and you are entitled to the detail:</p>
+    <ul>
+      <li><strong>Groq</strong> (audio → text) contractually undertakes not to use transmitted
+      content, nor the results produced, to train or fine-tune its models. This undertaking does
+      not depend on the plan in use.</li>
+      <li><strong>Google</strong> (summaries, study cards, chat) states that on the
+      <strong>free tier</strong> of the Gemini API — the one Recap currently uses — submitted
+      content and generated responses are used to provide, improve and develop Google products
+      and services, including its machine learning technologies, and that human reviewers may
+      read and annotate them, after disconnecting the data from the account and API key. Google
+      expressly advises against submitting sensitive or confidential information to that tier.</li>
+    </ul>
+    <p><strong>Therefore: do not use Recap on confidential, medical, sensitive professional or
+    privileged recordings.</strong> Should this tier change, this page will be updated.</p>
+    <p>AI-generated results may contain errors or omissions: always check important information
+    against the source.</p>
+
     <h2>4. Retention</h2>
     <ul>
       <li>Account, profile, subscription and usage data: kept while your account exists; deleted on request.</li>
-      <li>Audio and transcript content sent for processing: not stored on our servers (processed in real time).</li>
+      <li>Audio and transcript content sent for processing: never stored on our servers (processed in real time). At the AI providers, retention is governed by their own policies — see §3.</li>
       <li>Your content stays on your device and is removed when you delete it or uninstall the app.</li>
       <li>Purchase/billing records: kept by Google Play and RevenueCat for legal/accounting reasons (typically up to 10 years), outside our direct control.</li>
     </ul>
@@ -100,15 +118,15 @@
   <!-- ===================== FRANÇAIS ===================== -->
   <section id="contenu-fr">
     <h1>Politique de confidentialité</h1>
-    <p class="discret">Application <span class="marque">Recap</span> — éditée par Florian Thibault.<br/>
-    Dernière mise à jour : 16 juin 2026.</p>
+    <p class="discret">Application <span class="marque">Recap</span> — éditée par la société BrightVision.<br/>
+    Dernière mise à jour : 10 août 2026.</p>
 
     <p>Cette politique explique quelles données <span class="marque">Recap</span> traite, pourquoi,
     avec qui elles sont partagées et combien de temps elles sont conservées. Recap transforme vos
     vidéos/audios en transcriptions, résumés, fiches de révision et assistant de discussion.</p>
 
     <h2>1. Qui sommes-nous</h2>
-    <p>Responsable du traitement : Florian Thibault. Contact :
+    <p>Responsable du traitement : la société BrightVision. Contact :
     <a href="mailto:support.app.bv@gmail.com">support.app.bv@gmail.com</a>.</p>
 
     <h2>2. Données traitées</h2>
@@ -116,24 +134,44 @@
       <tr><th>Donnée</th><th>Pourquoi</th><th>Stockée où</th></tr>
       <tr><td>Nom, e-mail, ID utilisateur (via Google Sign-In)</td><td>Authentification, gestion du compte</td><td>Notre serveur (Supabase)</td></tr>
       <tr><td>Historique des achats (abonnement, statut)</td><td>Débloquer le plan payant, anti-fraude</td><td>Serveur (Supabase), RevenueCat, Google Play</td></tr>
-      <tr><td>Audio extrait de vos médias</td><td>Transcription parole-vers-texte</td><td>Envoyé à Groq, traité en temps réel, <strong>non stocké</strong></td></tr>
-      <tr><td>Texte du transcript (si vous utilisez l'IA)</td><td>Résumés, fiches, chat</td><td>Envoyé à Google (Gemini), traité en temps réel, <strong>non stocké côté serveur</strong></td></tr>
+      <tr><td>Audio extrait de vos médias</td><td>Transcription parole-vers-texte</td><td>Envoyé à Groq, traité en temps réel, <strong>jamais stocké sur nos serveurs</strong> — voir §3</td></tr>
+      <tr><td>Texte du transcript (si vous utilisez l'IA)</td><td>Résumés, fiches, chat</td><td>Envoyé à Google (Gemini, <strong>offre gratuite</strong>), <strong>jamais stocké sur nos serveurs</strong> — mais utilisé par Google, voir §3</td></tr>
       <tr><td>Usage de l'app (nombre de transcriptions, quotas)</td><td>Appliquer les limites du plan, anti-abus</td><td>Notre serveur (Supabase)</td></tr>
       <tr><td>Identifiant d'appareil / d'installation</td><td>Validation des achats, anti-fraude (RevenueCat)</td><td>RevenueCat</td></tr>
       <tr><td>Vos contenus : transcriptions, résumés, fiches, chat, vignettes, médias importés</td><td>Fonctions principales</td><td><strong>Uniquement sur votre appareil</strong> — jamais envoyés à nos serveurs</td></tr>
     </table>
 
-    <h2>3. Sous-traitants</h2>
+    <h2>3. Sous-traitants et intelligence artificielle</h2>
     <p>Nous utilisons les sous-traitants suivants, agissant pour notre compte : <strong>Supabase</strong>
     (auth, base de données), <strong>Groq</strong> (transcription), <strong>Google / Gemini</strong>
     (résumés, fiches, chat IA), <strong>RevenueCat</strong> et <strong>Google Play Billing</strong>
     (abonnements). Nous ne <strong>vendons pas</strong> vos données et ne les utilisons <strong>pas</strong>
     à des fins publicitaires. L'app ne contient <strong>aucune publicité ni identifiant publicitaire</strong>.</p>
 
+    <p>Ce que les deux prestataires d'IA font de vos contenus — <strong>les deux régimes sont
+    différents</strong>, et nous vous devons le détail :</p>
+    <ul>
+      <li><strong>Groq</strong> (audio → texte) s'engage contractuellement à ne pas utiliser les
+      contenus transmis, ni les résultats produits, pour entraîner ou affiner ses modèles. Cet
+      engagement ne dépend pas de l'offre souscrite.</li>
+      <li><strong>Google</strong> (résumés, fiches, chat) indique que sur l'<strong>offre
+      gratuite</strong> de l'API Gemini — celle que Recap utilise aujourd'hui — les contenus
+      soumis et les réponses produites servent à fournir, améliorer et développer les produits et
+      services Google, y compris ses technologies d'apprentissage automatique, et que des
+      relecteurs humains peuvent les lire et les annoter, après dissociation du compte et de la
+      clé d'accès. Google déconseille expressément d'envoyer des informations sensibles ou
+      confidentielles à cette offre.</li>
+    </ul>
+    <p><strong>En conséquence : n'utilisez pas Recap sur des enregistrements confidentiels,
+    médicaux, professionnels sensibles ou couverts par le secret.</strong> Si cette offre venait à
+    changer, cette page serait mise à jour.</p>
+    <p>Les résultats produits par l'IA peuvent contenir des erreurs ou des omissions : vérifiez
+    toujours les informations importantes à la source.</p>
+
     <h2>4. Conservation</h2>
     <ul>
       <li>Compte, profil, abonnement et usage : conservés tant que le compte existe ; supprimés sur demande.</li>
-      <li>Audio et transcript envoyés pour traitement : non stockés sur nos serveurs (traités en temps réel).</li>
+      <li>Audio et transcript envoyés pour traitement : jamais stockés sur nos serveurs (traités en temps réel). Chez les prestataires d'IA, les durées relèvent de leurs propres politiques — voir §3.</li>
       <li>Vos contenus restent sur votre appareil et sont supprimés quand vous les effacez ou désinstallez l'app.</li>
       <li>Enregistrements d'achat : conservés par Google Play et RevenueCat pour obligations légales/comptables (jusqu'à ~10 ans), hors de notre contrôle direct.</li>
     </ul>
