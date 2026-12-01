@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Recap — Terms of Use / Conditions d'utilisation</title>
+<style>
+  :root { color-scheme: dark; }
+  body {
+    margin: 0; background: #07090F; color: #E8ECF4;
+    font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  .enveloppe { max-width: 760px; margin: 0 auto; padding: 24px 20px 64px; }
+  h1 { font-size: 26px; margin: 0 0 4px; }
+  h2 { font-size: 19px; margin: 30px 0 8px; color: #46E3C3; }
+  .marque { color: #7A7BFF; font-weight: 600; }
+  a { color: #46E3C3; word-break: break-word; }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  .discret { color: #9AA3B2; font-size: 14px; }
+  .pied { margin-top: 40px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.10); }
+  .bascule { display: flex; gap: 8px; justify-content: flex-end; margin-bottom: 8px; }
+  .bascule button {
+    background: rgba(255,255,255,0.05); color: #9AA3B2; cursor: pointer;
+    border: 1px solid rgba(255,255,255,0.14); border-radius: 999px;
+    padding: 6px 14px; font-size: 13px; font-weight: 600;
+  }
+  .bascule button[aria-current="true"] { color: #07090F; background: #46E3C3; border-color: #46E3C3; }
+</style>
+</head>
+<body>
+<div class="enveloppe">
+  <div class="bascule">
+    <button id="btn-fr" type="button" onclick="setLang('fr')">Français</button>
+    <button id="btn-en" type="button" onclick="setLang('en')">English</button>
+  </div>
+
+  <!-- ===================== ENGLISH ===================== -->
+  <section id="contenu-en" lang="en">
+    <h1>Terms of Use</h1>
+    <p class="discret">App <span class="marque">Recap</span> (Android, tel.thibault.transcriptai).<br/>
+    Last updated: 1 December 2026.</p>
+
+    <p>These terms of use govern access to and use of the <span class="marque">Recap</span>
+    mobile app. By installing or using Recap, you accept them. If you do not accept them, do
+    not use the app.</p>
+    <p>Publisher: Florian Thibault. Contact:
+    <a href="mailto:support.app.bv@gmail.com">support.app.bv@gmail.com</a>.</p>
+
+    <h2>1. Purpose of the service</h2>
+    <p>Recap transcribes your videos and audio into text, then produces on request summaries,
+    review cards and a chat with an assistant about the transcribed content. The media can be a
+    file from your device (video or audio), a video recorded with the camera, or a video
+    designated by a YouTube, TikTok or Instagram link. Recap is a study aid intended for personal
+    use.</p>
+
+    <h2>2. Account</h2>
+    <p>Signing in with a Google account is required to transcribe and to use the artificial
+    intelligence features. Sign-in uses Google Sign-In; the account is managed by our
+    authentication provider, Supabase. It lets us enforce the limits of your plan and attach your
+    subscription to it.</p>
+    <p>One account per person. You are responsible for access to your Google account and for any
+    activity carried out from your Recap account. Recap is not directed at children under 13.</p>
+
+    <h2>3. Plans, subscriptions and purchases</h2>
+    <p>Recap offers a free plan, <strong>Discovery</strong>, and two paid monthly subscriptions, as
+    presented in the app:</p>
+    <ul>
+      <li><strong>Boost</strong>: up to 20 videos per day, and summaries;</li>
+      <li><strong>Genius</strong>: up to 50 videos per day, summaries, review cards and chat.</li>
+    </ul>
+    <p>The Discovery plan lets you transcribe within reduced limits; summaries, review cards and
+    chat are reserved for the paid plans.</p>
+    <p>Subscriptions are purchased, billed, renewed and cancelled through Google Play (Google Play
+    Billing), under the Google Play terms; our provider RevenueCat tracks their status to activate
+    your plan. The price shown in the app comes from Google Play; the price charged, including
+    taxes, is the one Google Play displays at the time of purchase. A subscription renews
+    automatically until you cancel it, which you can do at any time from Google Play. After a
+    purchase, your plan may take a few minutes to activate. When a subscription ends, the account
+    returns to the Discovery plan. Refund requests are governed by the Google Play policy.</p>
+
+    <h2>4. Usage limits</h2>
+    <p>Each plan has limits enforced by our servers: a number of transcriptions per day (the day
+    starts at midnight, Paris time), a monthly transcription volume, a maximum length per media
+    and, for the chat, a number of messages per day. Importing from a link is limited to videos of
+    80 minutes or less. These limits protect the service against abuse and keep its cost under
+    control; they may change. When a limit is reached, the app tells you.</p>
+    <p>A transcription cancelled in the app after it has been sent is still counted, because
+    processing continues on our servers.</p>
+
+    <h2>5. Third-party services and artificial intelligence</h2>
+    <p>To provide the service, Recap sends some data to technical providers:</p>
+    <ul>
+      <li><strong>Transcription</strong>: the audio track extracted from your media is sent to
+      <strong>Groq</strong>, which transcribes it with the Whisper model (whisper-large-v3-turbo,
+      or whisper-large-v3 as a fallback) and returns the text.</li>
+      <li><strong>Summaries, review cards and chat</strong>: the text of the relevant transcript
+      (and, for the chat, your questions and the conversation so far) is sent to the
+      <strong>Google Gemini</strong> API (Google's Gemini and Gemma models). If that API is
+      unavailable, the request is passed to <strong>Groq</strong>, which processes it with open
+      models it hosts.</li>
+      <li><strong>Account, limits and subscription</strong>: Supabase (authentication, database),
+      RevenueCat and Google Play (subscriptions).</li>
+    </ul>
+    <p>This data is sent for the sole purpose of producing the result you ask for. The working copy
+    of your media is deleted once its audio track has been extracted, and your content
+    (transcripts, summaries, review cards, conversations) stays on your device. Recap currently
+    uses the free tier of the Gemini API, on which Google states that it may use submitted content
+    to improve its products and have some of it read by human reviewers. <strong>Therefore, do not
+    use Recap on confidential, medical, sensitive professional or privileged recordings.</strong>
+    Details are in the <a href="confidentialite.html?lang=en">privacy policy</a>.</p>
+
+    <h2>6. Your content and imported content</h2>
+    <p>You remain the owner of the media you import and of the content produced from it.</p>
+    <p>You warrant that you hold the rights and permissions required to import each media and have
+    it transcribed and analysed, whether it is a file, a recording made with the camera or a video
+    designated by a link. This applies in particular to works protected by copyright and to
+    recordings of people (voice, image, private conversations). You use Recap for personal
+    purposes: transcripts and content produced from a third party's work must not be distributed
+    or exploited in breach of its author's rights.</p>
+    <p>Importing from a link only works for videos that can be viewed without signing in; the video
+    is retrieved directly from your device. It grants you no rights over the original video: the terms of the platform concerned
+    (YouTube, TikTok, Instagram) still apply, and it is up to you to comply with them.</p>
+    <p>Your content is stored only on your device; the publisher keeps no copy of it and cannot
+    restore it. It disappears if you delete it, uninstall the app or lose your device. The
+    “export my data” feature in the Observatory lets you export your transcripts.</p>
+
+    <h2>7. Results produced by artificial intelligence</h2>
+    <p>Transcripts, summaries, review cards and chat answers are produced automatically by
+    artificial intelligence models. They are provided with no guarantee of accuracy, completeness
+    or fitness for a particular purpose, and may contain errors, omissions, misheard passages or
+    inaccurate statements. They are a study aid and never constitute medical, legal, financial or
+    professional advice. Check any important information against the source; you alone are
+    responsible for how you use them.</p>
+
+    <h2>8. Prohibited uses</h2>
+    <p>You may not:</p>
+    <ul>
+      <li>use Recap in breach of the law or of the rights of others (copyright, privacy, image
+      rights);</li>
+      <li>produce or distribute with Recap content that is unlawful, hateful, defamatory or
+      misleading;</li>
+      <li>circumvent the usage limits or the payment mechanisms, in particular by creating several
+      accounts;</li>
+      <li>automate the use of the app, or resell or share access to the service;</li>
+      <li>access or attempt to access the service or its servers by any means other than the app,
+      disrupt it, decompile it or copy it, except where the law allows it.</li>
+    </ul>
+    <p>In the event of manifest abuse or serious breach, the publisher may suspend or close the
+    account concerned.</p>
+
+    <h2>9. Intellectual property</h2>
+    <p>The app, its name, its logo, its interface and its texts belong to the publisher. Recap
+    grants you a personal, non-exclusive and non-transferable right of use, within the framework of
+    the Google Play terms. The publisher claims no rights over your content.</p>
+
+    <h2>10. Service availability</h2>
+    <p>The service is provided “as is” and as available, with no guarantee that it will be free of
+    interruptions or errors. Transcription, artificial intelligence, sign-in and subscriptions rely
+    on third-party services (Groq, Google, Supabase, RevenueCat, Google Play) and on an Internet
+    connection; an outage or a limit at one of them may make some features temporarily
+    unavailable. Importing from a link also depends on the platforms concerned, which may block it.
+    The publisher may change, limit or discontinue features.</p>
+
+    <h2>11. Limitation of liability</h2>
+    <p>To the extent permitted by law, the publisher cannot be held liable for indirect damages,
+    for the loss of data or content stored on your device, or for the consequences of using a
+    result produced by artificial intelligence without checking it. Its liability shall not exceed
+    the amount you paid for the app over the last twelve months. Nothing in these terms limits the
+    mandatory rights you have as a consumer.</p>
+
+    <h2>12. Personal data</h2>
+    <p>The processing of your personal data is described in the Recap
+    <a href="confidentialite.html?lang=en">privacy policy</a>.</p>
+
+    <h2>13. Termination and account deletion</h2>
+    <p>You may stop using Recap at any time. To delete your account: <strong>Observatory</strong>
+    tab → <strong>Account</strong> card → <strong>“delete account”</strong>. Deletion permanently
+    erases the account, the usage counters and the subscription status on our servers, then the
+    local data on the device. You can also request it without the app, following the procedure on
+    the <a href="index.html?lang=en">account deletion page</a>.</p>
+    <p><strong>Deleting your account does not cancel an active subscription</strong>: cancel it in
+    Google Play to stop it from renewing.</p>
+    <p>The publisher may suspend or terminate access in the event of a serious breach of these
+    terms, in particular fraud or abusive use.</p>
+
+    <h2>14. Changes to these terms</h2>
+    <p>These terms may be amended, in particular to reflect changes to the app, to the services it
+    uses or to the law. The last-updated date at the top of this page identifies the version in
+    force.</p>
+
+    <h2>15. Governing law, language and contact</h2>
+    <p>These terms are governed by French law. If you are a consumer resident in another country
+    of the European Union, you keep the benefit of the mandatory provisions of the law of your
+    country of residence. In the event of a dispute, please first write to
+    <a href="mailto:support.app.bv@gmail.com">support.app.bv@gmail.com</a> so that an amicable
+    solution can be sought; failing agreement, the French courts have jurisdiction, subject to
+    mandatory consumer protection rules.</p>
+    <p>This English version is the authoritative one; the French version is a courtesy
+    translation.</p>
+    <p>Any question about these terms:
+    <a href="mailto:support.app.bv@gmail.com">support.app.bv@gmail.com</a>.</p>
+
+    <p class="discret pied">Recap — Terms of Use ·
+    <a href="confidentialite.html?lang=en">Privacy Policy</a> ·
+    <a href="index.html?lang=en">Account deletion</a> ·
+    Contact: <a href="mailto:support.app.bv@gmail.com">support.app.bv@gmail.com</a></p>
+  </section>
+
+  <!-- ===================== FRANÇAIS ===================== -->
+  <section id="contenu-fr" lang="fr">
+    <h1>Conditions d'utilisation</h1>
+    <p class="discret">Application <span class="marque">Recap</span> (Android, tel.thibault.transcriptai).<br/>
+    Dernière mise à jour : 1er décembre 2026.</p>
+
+    <p>Les présentes conditions d'utilisation régissent l'accès à l'application mobile
+    <span class="marque">Recap</span> et son utilisation. En installant ou en utilisant Recap,
+    vous les acceptez. Si vous ne les acceptez pas, n'utilisez pas l'application.</p>
+    <p>Éditeur : Florian Thibault. Contact :
+    <a href="mailto:support.app.bv@gmail.com">support.app.bv@gmail.com</a>.</p>
+
+    <h2>1. Objet du service</h2>
+    <p>Recap transcrit vos vidéos et vos audios en texte, puis produit à votre demande des
+    synthèses, des fiches de révision et un dialogue avec un assistant sur le contenu transcrit.
+    Le média peut être un fichier de votre appareil (vidéo ou audio), une vidéo filmée avec
+    l'appareil photo, ou une vidéo désignée par un lien YouTube, TikTok ou Instagram.
+    Recap est un outil d'aide à l'étude destiné à un usage personnel.</p>
+
+    <h2>2. Compte</h2>
+    <p>La connexion avec un compte Google est nécessaire pour transcrire et pour utiliser les
+    fonctions d'intelligence artificielle. Elle passe par Google Sign-In ; le compte est géré par
+    notre prestataire d'authentification, Supabase. Elle permet d'appliquer les limites de votre
+    plan et d'y rattacher votre abonnement.</p>
+    <p>Un compte par personne. Vous êtes responsable de l'accès à votre compte Google et de toute
+    activité réalisée depuis votre compte Recap. Recap ne s'adresse pas aux enfants de moins de
+    13 ans.</p>
+
+    <h2>3. Plans, abonnements et achats</h2>
+    <p>Recap propose un plan gratuit, <strong>Découverte</strong>, et deux abonnements mensuels
+    payants, tels que l'application les présente :</p>
+    <ul>
+      <li><strong>Boost</strong> : jusqu'à 20 vidéos par jour, et les synthèses ;</li>
+      <li><strong>Genius</strong> : jusqu'à 50 vidéos par jour, les synthèses, les fiches de
+      révision et le dialogue.</li>
+    </ul>
+    <p>Le plan Découverte permet de transcrire dans des limites réduites ; les synthèses, les
+    fiches de révision et le dialogue sont réservés aux plans payants.</p>
+    <p>Les abonnements sont souscrits, facturés, renouvelés et résiliés par l'intermédiaire de
+    Google Play (Google Play Billing), selon les conditions de Google Play ; notre prestataire
+    RevenueCat en suit l'état pour activer votre plan. Le prix affiché dans l'application provient
+    de Google Play ; le prix facturé, taxes comprises, est celui que Google Play indique au moment
+    de l'achat. L'abonnement se renouvelle automatiquement jusqu'à sa résiliation, possible à tout
+    moment depuis Google Play. Après un achat, l'activation du plan peut prendre quelques minutes.
+    À la fin d'un abonnement, le compte revient au plan Découverte. Les demandes de remboursement
+    relèvent de la politique de Google Play.</p>
+
+    <h2>4. Limites d'usage</h2>
+    <p>Chaque plan comporte des limites contrôlées par nos serveurs : un nombre de transcriptions
+    par jour (le jour commence à minuit, heure de Paris), un volume de transcription par mois, une
+    durée maximale par média et, pour le dialogue, un nombre de messages par jour. L'import par
+    lien est limité aux vidéos de 80 minutes au plus. Ces limites protègent le service contre les
+    abus et en maîtrisent le coût ; elles peuvent évoluer. Quand une limite est atteinte,
+    l'application vous l'indique.</p>
+    <p>Une transcription annulée dans l'application après son envoi est tout de même décomptée,
+    car le traitement se poursuit sur nos serveurs.</p>
+
+    <h2>5. Services tiers et intelligence artificielle</h2>
+    <p>Pour fournir le service, Recap envoie certaines données à des prestataires techniques :</p>
+    <ul>
+      <li><strong>Transcription</strong> : la piste audio extraite de votre média est envoyée à
+      <strong>Groq</strong>, qui la transcrit avec le modèle Whisper (whisper-large-v3-turbo, ou
+      whisper-large-v3 en secours) et renvoie le texte.</li>
+      <li><strong>Synthèses, fiches de révision et dialogue</strong> : le texte du transcript
+      concerné (et, pour le dialogue, vos questions et la conversation en cours) est envoyé à
+      l'API <strong>Google Gemini</strong> (modèles Gemini et Gemma de Google). Si cette API est
+      indisponible, la demande est transmise à <strong>Groq</strong>, qui la traite avec des
+      modèles ouverts qu'il héberge.</li>
+      <li><strong>Compte, limites et abonnement</strong> : Supabase (authentification, base de
+      données), RevenueCat et Google Play (abonnements).</li>
+    </ul>
+    <p>Ces envois ont pour seul but de produire le résultat que vous demandez. La copie de travail
+    de votre média est supprimée une fois sa piste audio extraite, et vos contenus
+    (transcriptions, synthèses, fiches, conversations) restent sur votre appareil. Recap utilise
+    aujourd'hui l'offre gratuite de l'API Gemini, sur laquelle Google indique pouvoir utiliser les
+    contenus soumis pour améliorer ses produits et en faire lire une partie par des relecteurs
+    humains. <strong>N'utilisez donc pas Recap sur des enregistrements confidentiels, médicaux,
+    professionnels sensibles ou couverts par le secret.</strong> Le détail figure dans la
+    <a href="confidentialite.html?lang=fr">politique de confidentialité</a>.</p>
+
+    <h2>6. Vos contenus et les contenus importés</h2>
+    <p>Vous restez propriétaire des médias que vous importez et des contenus produits à partir
+    d'eux.</p>
+    <p>Vous garantissez disposer des droits et autorisations nécessaires pour importer chaque média
+    et le faire transcrire et analyser, qu'il s'agisse d'un fichier, d'un enregistrement fait avec
+    l'appareil photo ou d'une vidéo désignée par un lien. Cela vaut en particulier pour les œuvres
+    protégées par le droit d'auteur et pour les enregistrements de personnes (voix, image, propos
+    privés). Vous utilisez Recap à titre personnel : les transcriptions et contenus produits à
+    partir de l'œuvre d'un tiers ne doivent pas être diffusés ou exploités en violation des droits
+    de son auteur.</p>
+    <p>L'import par lien ne fonctionne que pour des vidéos visibles sans connexion ; la vidéo est
+    récupérée directement depuis votre appareil. Il ne vous confère aucun droit sur la vidéo d'origine : les
+    conditions de la plateforme concernée (YouTube, TikTok, Instagram) restent applicables, et il
+    vous appartient de les respecter.</p>
+    <p>Vos contenus sont enregistrés uniquement sur votre appareil ; l'éditeur n'en garde aucune
+    copie et ne peut pas les restaurer. Ils disparaissent si vous les supprimez, si vous
+    désinstallez l'application ou si vous perdez votre appareil. La fonction « exporter mes
+    données » de l'Observatoire permet d'en exporter les transcriptions.</p>
+
+    <h2>7. Résultats produits par l'intelligence artificielle</h2>
+    <p>Les transcriptions, synthèses, fiches de révision et réponses du dialogue sont produites
+    automatiquement par des modèles d'intelligence artificielle. Elles sont fournies sans garantie
+    d'exactitude, d'exhaustivité ni d'adéquation à un usage particulier, et peuvent contenir des
+    erreurs, des omissions, des passages mal entendus ou des affirmations inexactes. Elles
+    constituent une aide à l'étude et jamais un avis médical, juridique, financier ou
+    professionnel. Vérifiez toute information importante à la source ; vous êtes seul responsable
+    de l'usage que vous en faites.</p>
+
+    <h2>8. Usages interdits</h2>
+    <p>Il est interdit :</p>
+    <ul>
+      <li>d'utiliser Recap en violation de la loi ou des droits de tiers (droit d'auteur, vie
+      privée, droit à l'image) ;</li>
+      <li>de produire ou de diffuser avec Recap des contenus illicites, haineux, diffamatoires ou
+      trompeurs ;</li>
+      <li>de contourner les limites d'usage ou les mécanismes de paiement, notamment en créant
+      plusieurs comptes ;</li>
+      <li>d'automatiser l'utilisation de l'application, de revendre ou de partager l'accès au
+      service ;</li>
+      <li>d'accéder ou de tenter d'accéder au service ou à ses serveurs par d'autres moyens que
+      l'application, de le perturber, de le décompiler ou de le copier, sauf dans les cas où la loi
+      l'autorise.</li>
+    </ul>
+    <p>En cas d'abus manifeste ou de manquement grave, l'éditeur peut suspendre ou fermer le compte
+    concerné.</p>
+
+    <h2>9. Propriété intellectuelle</h2>
+    <p>L'application, son nom, son logo, son interface et ses textes appartiennent à l'éditeur.
+    Recap vous accorde un droit d'usage personnel, non exclusif et non transférable, dans le cadre
+    des conditions de Google Play. L'éditeur ne revendique aucun droit sur vos contenus.</p>
+
+    <h2>10. Disponibilité du service</h2>
+    <p>Le service est fourni « en l'état » et selon sa disponibilité, sans garantie d'absence
+    d'interruption ou d'erreur. La transcription, l'intelligence artificielle, la connexion et les
+    abonnements reposent sur des services tiers (Groq, Google, Supabase, RevenueCat, Google Play)
+    et sur une connexion Internet ; une panne ou une limite de l'un d'eux peut rendre certaines
+    fonctions temporairement indisponibles. L'import par lien dépend en outre des plateformes
+    concernées, qui peuvent le bloquer. L'éditeur peut faire évoluer, limiter ou arrêter des
+    fonctionnalités.</p>
+
+    <h2>11. Limitation de responsabilité</h2>
+    <p>Dans les limites permises par la loi, l'éditeur ne peut être tenu responsable des dommages
+    indirects, de la perte de données ou de contenus enregistrés sur votre appareil, ni des
+    conséquences de l'usage sans vérification d'un résultat produit par l'intelligence
+    artificielle. Sa responsabilité ne saurait excéder le montant que vous avez versé pour
+    l'application au cours des douze derniers mois. Rien dans les présentes ne limite les droits
+    impératifs dont vous disposez en tant que consommateur.</p>
+
+    <h2>12. Données personnelles</h2>
+    <p>Le traitement de vos données personnelles est décrit dans la
+    <a href="confidentialite.html?lang=fr">politique de confidentialité</a> de Recap.</p>
+
+    <h2>13. Résiliation et suppression du compte</h2>
+    <p>Vous pouvez cesser d'utiliser Recap à tout moment. Pour supprimer votre compte : onglet
+    <strong>Observatoire</strong> → carte <strong>Compte</strong> → <strong>« supprimer le
+    compte »</strong>. La suppression efface définitivement le compte, les compteurs d'usage et
+    l'état de l'abonnement sur nos serveurs, puis les données locales de l'appareil. Vous pouvez
+    aussi la demander sans l'application, selon la procédure de la
+    <a href="index.html?lang=fr">page de suppression du compte</a>.</p>
+    <p><strong>La suppression du compte ne résilie pas un abonnement en cours</strong> :
+    résiliez-le dans Google Play pour arrêter son renouvellement.</p>
+    <p>L'éditeur peut suspendre ou résilier l'accès en cas de manquement grave aux présentes
+    conditions, notamment de fraude ou d'usage abusif.</p>
+
+    <h2>14. Modification des conditions</h2>
+    <p>Les présentes conditions peuvent être modifiées, notamment pour suivre l'évolution de
+    l'application, des services qu'elle utilise ou de la loi. La date de dernière mise à jour
+    indiquée en haut de cette page identifie la version en vigueur.</p>
+
+    <h2>15. Droit applicable, langue et contact</h2>
+    <p>Les présentes conditions sont soumises au droit français. Si vous êtes un consommateur
+    résidant dans un autre pays de l'Union européenne, vous conservez le bénéfice des dispositions
+    impératives de la loi de votre pays de résidence. En cas de litige, écrivez d'abord à
+    <a href="mailto:support.app.bv@gmail.com">support.app.bv@gmail.com</a> afin de rechercher une
+    solution amiable ; à défaut d'accord, les tribunaux français sont compétents, sous réserve des
+    règles impératives protectrices des consommateurs.</p>
+    <p>La version anglaise de ces conditions fait foi ; la version française en est une traduction
+    de courtoisie.</p>
+    <p>Toute question sur ces conditions :
+    <a href="mailto:support.app.bv@gmail.com">support.app.bv@gmail.com</a>.</p>
+
+    <p class="discret pied">Recap — Conditions d'utilisation ·
+    <a href="confidentialite.html?lang=fr">Politique de confidentialité</a> ·
+    <a href="index.html?lang=fr">Suppression du compte</a> ·
+    Contact : <a href="mailto:support.app.bv@gmail.com">support.app.bv@gmail.com</a></p>
+  </section>
+</div>
+
+<script>
+  // Bascule de langue, comme les autres pages de Recap : anglais par défaut,
+  // bouton « Français » pour basculer. Le paramètre ?lang=fr ou ?lang=en de
+  // l'adresse choisit la langue d'arrivée. Sans JavaScript, les deux sections
+  // restent visibles (repli sûr).
+  function setLang(l) {
+    document.documentElement.lang = l;
+    document.getElementById('contenu-fr').style.display = (l === 'fr') ? 'block' : 'none';
+    document.getElementById('contenu-en').style.display = (l === 'en') ? 'block' : 'none';
+    document.getElementById('btn-fr').setAttribute('aria-current', l === 'fr');
+    document.getElementById('btn-en').setAttribute('aria-current', l === 'en');
+    document.title = (l === 'fr')
+      ? "Recap — Conditions d'utilisation"
+      : 'Recap — Terms of Use';
+  }
+  var demandee = '';
+  try { demandee = (new URLSearchParams(location.search).get('lang') || '').slice(0, 2).toLowerCase(); } catch (e) {}
+  setLang(demandee === 'fr' ? 'fr' : 'en');
+</script>
+</body>
+</html>

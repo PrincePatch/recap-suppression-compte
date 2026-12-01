@@ -101,7 +101,8 @@
       jamais votre appareil.</li>
     </ul>
 
-    <p class="discret">Contact : <a href="mailto:support.app.bv@gmail.com">support.app.bv@gmail.com</a></p>
+    <p class="discret">Contact : <a href="mailto:support.app.bv@gmail.com">support.app.bv@gmail.com</a> ·
+    <a href="cgu.html?lang=fr">Conditions d'utilisation</a></p>
   </section>
 
   <!-- ===================== ENGLISH ===================== -->
@@ -156,14 +157,16 @@
       server-side after deletion — this data never leaves your device.</li>
     </ul>
 
-    <p class="discret">Contact: <a href="mailto:support.app.bv@gmail.com">support.app.bv@gmail.com</a></p>
+    <p class="discret">Contact: <a href="mailto:support.app.bv@gmail.com">support.app.bv@gmail.com</a> ·
+    <a href="cgu.html?lang=en">Terms of Use</a></p>
   </section>
 </div>
 
 <script>
   // Bascule de langue. Choix initial = ANGLAIS par défaut ; le bouton
-  // « Français » permet de basculer. Sans JavaScript, les deux sections
-  // restent visibles (repli sûr).
+  // « Français » permet de basculer ; le paramètre ?lang=fr de l'adresse
+  // (liens des conditions d'utilisation) ouvre directement le français.
+  // Sans JavaScript, les deux sections restent visibles (repli sûr).
   function setLang(l) {
     document.documentElement.lang = l;
     document.getElementById('contenu-fr').style.display = (l === 'fr') ? 'block' : 'none';
@@ -174,7 +177,9 @@
       ? 'Recap — Suppression du compte et des données'
       : 'Recap — Account & data deletion';
   }
-  setLang('en');
+  var demandee = '';
+  try { demandee = (new URLSearchParams(location.search).get('lang') || '').slice(0, 2).toLowerCase(); } catch (e) {}
+  setLang(demandee === 'fr' ? 'fr' : 'en');
 </script>
 </body>
 </html>
